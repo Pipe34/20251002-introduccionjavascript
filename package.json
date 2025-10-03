@@ -1,0 +1,20 @@
+{
+  "name": "03-javascript-exercise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "exercises": "node exercises/01-exercises.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pipe34/20251002-introduccionjavascript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pipe34/20251002-introduccionjavascript/issues"
+  },
+  "homepage": "https://github.com/Pipe34/20251002-introduccionjavascript#readme"
+}
