@@ -4,7 +4,33 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "exercises": "node exercises/01-exercises.js"
+    "exercises-01": "node exercises/01-exercises.js",
+    "exercises-02": "node exercises/02-exercises.js",
+    "exercises-03": "node exercises/03-exercises.js",
+    "exercises-04": "node exercises/04-exercises.js",
+    "exercises-05": "node exercises/05-exercises.js",
+    "exercises-06": "node exercises/06-exercises.js",
+    "exercises-07": "node exercises/07-exercises.js",
+    "exercises-08": "node exercises/08-exercises.js",
+    "exercises-09": "node exercises/09-exercises.js",
+    "exercises-10": "node exercises/10-exercises.js",
+    "exercises-11": "node exercises/11-exercises.js",
+    "exercises-12": "node exercises/12-exercises.js",
+    "exercises-13": "node exercises/13-exercises.js",
+    "exercises-14": "node exercises/14-exercises.js",
+    "exercises-15": "node exercises/15-exercises.js",
+    "exercises-16": "node exercises/16-exercises.js",
+    "exercises-17": "node exercises/17-exercises.js",
+    "exercises-18": "node exercises/18-exercises.js",
+    "exercises-19": "node exercises/19-exercises.js",
+    "exercises-20": "node exercises/20-exercises.js",
+    "exercises-21": "node exercises/21-exercises.js",
+    "exercises-22": "node exercises/22-exercises.js",
+    "exercises-23": "node exercises/23-exercises.js",
+    "exercises-24": "node exercises/24-exercises.js",
+    "exercises-25": "node exercises/25-exercises.js"
+    
+
   },
   "repository": {
     "type": "git",
